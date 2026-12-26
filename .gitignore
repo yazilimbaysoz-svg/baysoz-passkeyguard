@@ -11,3 +11,4 @@ build/
 htmlcov/
 *.sarif.json
 .DS_Store
+uv.lock
