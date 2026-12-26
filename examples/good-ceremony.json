@@ -1,0 +1,14 @@
+{
+  "expected_type": "webauthn.get",
+  "type": "webauthn.get",
+  "expected_challenge": "QW5faW52YWxpZF9jaGFsbGVuZ2VfMzJieXRlc19taW4",
+  "challenge": "QW5faW52YWxpZF9jaGFsbGVuZ2VfMzJieXRlc19taW4",
+  "origin": "https://login.example.com",
+  "cross_origin": false,
+  "up": true,
+  "uv": true,
+  "backup_eligible": false,
+  "backup_state": false,
+  "rp_id_hash": "a379a6f6eeafb9a55e378c118034e2751e682fab9f2d30ab13d2125586ce1947",
+  "sign_count": 2
+}

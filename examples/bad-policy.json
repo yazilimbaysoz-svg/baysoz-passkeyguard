@@ -1,0 +1,8 @@
+{
+  "rp_id": "",
+  "origins": ["http://evil.example.com", "https://*.example.com"],
+  "user_verification": "preferred",
+  "min_challenge_bytes": 8,
+  "timeout_ms": 10,
+  "allowed_algorithms": ["RS1"]
+}

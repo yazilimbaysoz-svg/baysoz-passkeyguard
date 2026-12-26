@@ -1,0 +1,11 @@
+{
+  "rp_id": "example.com",
+  "origins": ["https://login.example.com"],
+  "user_verification": "required",
+  "min_challenge_bytes": 32,
+  "timeout_ms": 60000,
+  "allowed_algorithms": ["ES256", "EdDSA"],
+  "attestation": "none",
+  "allow_synced_passkeys": false,
+  "resident_key": "required"
+}
